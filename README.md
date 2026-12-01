@@ -61,7 +61,7 @@ src/main/java/com/uninter/baozistore
 1. Clone o repositório:
 
 ```bash
-git clone [https://github.com/rafael7opes/baozistore](https://github.com/rafael7opes/baozistore)
+https://github.com/rafael7opes/baozistore
 ```
 
 2. Acesse a pasta do projeto e execute com o Maven Wrapper:
