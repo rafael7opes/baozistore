@@ -4,11 +4,11 @@ API REST desenvolvida em **Java** com **Spring Boot** para gerenciamento básico
 
 ## Tecnologias Utilizadas
 
-* **Java 17**
-* **Spring Boot** (Spring Web e Spring Data JPA)
-* **Banco de Dados H2** (em memória)
-* **Maven**
-* **Postman** (testes dos endpoints)
+- **Java 17**
+- **Spring Boot** (Spring Web e Spring Data JPA)
+- **Banco de Dados H2** (em memória)
+- **Maven**
+- **Postman** (testes dos endpoints)
 
 ## Arquitetura do Projeto
 
@@ -21,7 +21,11 @@ src/main/java/com/uninter/baozistore
 └── repository   # Interfaces Spring Data JPA
 ```
 
-##  Endpoints da API
+## Diagrama de Casos de Uso
+
+![Diagrama de Casos de Uso - API REST Baozi Store](diagrama-casos-de-uso.jpg)
+
+## Endpoints da API
 
 ### Clientes (`/clientes`)
 
@@ -52,12 +56,12 @@ src/main/java/com/uninter/baozistore
 
 ---
 
-##  Como Executar Localmente
+## Como Executar Localmente
 
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/rafael7opes/baozistore
+git clone [https://github.com/rafael7opes/baozistore](https://github.com/rafael7opes/baozistore)
 ```
 
 2. Acesse a pasta do projeto e execute com o Maven Wrapper:
