@@ -21,7 +21,7 @@ src/main/java/com/uninter/baozistore
 └── repository   # Interfaces Spring Data JPA
 ```
 
-## 📌 Endpoints da API
+##  Endpoints da API
 
 ### Clientes (`/clientes`)
 
@@ -52,7 +52,7 @@ src/main/java/com/uninter/baozistore
 
 ---
 
-## ▶️ Como Executar Localmente
+##  Como Executar Localmente
 
 1. Clone o repositório:
 
