@@ -23,7 +23,7 @@ src/main/java/com/uninter/baozistore
 
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso - API REST Baozi Store](diagrama-casos-de-uso.jpg)
+![Diagrama de Casos de Uso - API REST Baozi Store](diagrama-casos-de-uso.png)
 
 ## Endpoints da API
 
